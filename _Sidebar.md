@@ -3,4 +3,3 @@
   - [Learning](https://github.com/brainomite/thinkful-extra-resources/wiki/Career)
   - General
     - [Debugging](https://github.com/brainomite/thinkful-extra-resources/wiki/Debugging)
-  - Windows
