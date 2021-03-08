@@ -4,5 +4,6 @@
   - General
     - [Debugging](https://github.com/brainomite/thinkful-extra-resources/wiki/Debugging)
   - JavaScript
-    - Asynchronous JS
-      - [RESTful APIs](https://github.com/brainomite/thinkful-extra-resources/wiki/RESTful-APIs)
+    - [Fundamentals](https://github.com/brainomite/thinkful-extra-resources/wiki/JS-Fundamentals)
+    - [Asynchronous JS](https://github.com/brainomite/thinkful-extra-resources/wiki/Async)
+      - [RESTful APIs for Practice](https://github.com/brainomite/thinkful-extra-resources/wiki/RESTful-APIs)
