@@ -3,3 +3,6 @@
   - [Learning](https://github.com/brainomite/thinkful-extra-resources/wiki/Career)
   - General
     - [Debugging](https://github.com/brainomite/thinkful-extra-resources/wiki/Debugging)
+  - JavaScript
+    - Asynchronous JS
+      - [RESTful APIs](https://github.com/brainomite/thinkful-extra-resources/wiki/RESTful-APIs)
