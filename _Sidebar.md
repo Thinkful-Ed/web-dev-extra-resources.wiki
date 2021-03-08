@@ -1,9 +1,11 @@
 - [home](https://github.com/brainomite/thinkful-extra-resources/wiki)
   - [Career](https://github.com/brainomite/thinkful-extra-resources/wiki/Career)
-  - [Learning](https://github.com/brainomite/thinkful-extra-resources/wiki/Career)
   - General
     - [Debugging](https://github.com/brainomite/thinkful-extra-resources/wiki/Debugging)
   - JavaScript
     - [Fundamentals](https://github.com/brainomite/thinkful-extra-resources/wiki/JS-Fundamentals)
     - [Asynchronous JS](https://github.com/brainomite/thinkful-extra-resources/wiki/Async)
       - [RESTful APIs for Practice](https://github.com/brainomite/thinkful-extra-resources/wiki/RESTful-APIs)
+  - [Learning](https://github.com/brainomite/thinkful-extra-resources/wiki/Career)
+  - [React](https://github.com/brainomite/thinkful-extra-resources/wiki/React)
+  - [HTML/CSS](https://github.com/brainomite/thinkful-extra-resources/wiki/HTML-CSS)
