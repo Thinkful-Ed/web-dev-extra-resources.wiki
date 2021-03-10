@@ -11,6 +11,7 @@
 ## React Router
 
 - [React Router Tutorial](https://reactrouter.com/web/guides/quick-start)
+- [React Router v5: The Complete Guide - SitePoint](https://www.sitepoint.com/react-router-complete-guide/)
 
 ## Additional General Resources
 
@@ -19,3 +20,4 @@
   - [Learn React.js: Part II](https://www.codecademy.com/learn/react-102)
 - [YouTube - React JS Crash Course (2019)](https://youtu.be/sBws8MSXN7A)
 - [Scrimba - Learn React for free](https://scrimba.com/learn/learnreact)
+- [Tao of React - Software Design, Architecture & Best Practices](https://alexkondov.com/tao-of-react/)

@@ -7,3 +7,4 @@
 ## Promises
 
 - [Promise Basics](https://javascript.info/promise-basics)
+- [JavaScript Promises Explained](https://www.freecodecamp.org/news/javascript-promises-explained/)
