@@ -4,6 +4,7 @@ Warning this can be a trap and a time sync!
 
 ## Coding Fonts
 
+- [10 Best Programming Fonts to Save you from Eyestrain](https://www.elegantthemes.com/blog/wordpress/best-programming-fonts)
 - [List of fonts to try in website](https://www.programmingfonts.org/)
 
 ## Themes
