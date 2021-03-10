@@ -4,7 +4,7 @@
   - General
 
     - [Debugging](https://github.com/brainomite/thinkful-extra-resources/wiki/Debugging)
-    - [Browser Extensions](https://github.com/brainomite/thinkful-extra-resources/wiki/Browsers))
+    - [Browser Extensions](https://github.com/brainomite/thinkful-extra-resources/wiki/Browsers)
     - [Learning](https://github.com/brainomite/thinkful-extra-resources/wiki/Learning)
 
   - JavaScript
