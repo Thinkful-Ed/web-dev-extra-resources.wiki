@@ -18,6 +18,7 @@
     - [Fonts](https://github.com/brainomite/thinkful-extra-resources/wiki/Fonts)
   - Git/GitHub/Projects
     - [Project Readme resources](https://github.com/brainomite/thinkful-extra-resources/wiki/Readme)
+    - [Git/GitHub](https://github.com/brainomite/thinkful-extra-resources/wiki/Git)
   - tools
     - Visual Studio Code
       - [Extensions](https://github.com/brainomite/thinkful-extra-resources/wiki/VSCExtensions)
