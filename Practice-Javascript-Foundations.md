@@ -1,5 +1,5 @@
 In no particular order if difficulties here are a collection of
-[codewars](https://www.codewars.com/) extra problem
+[codewars](https://www.codewars.com/) extra problems
 
 - [A bugs trilogy: Episode 1 - "Let Math.Random(); decide your future"](https://www.codewars.com/kata/562e98755e9214cd2500003d/train/javascript)
 - [A Needle in the Haystack](https://www.codewars.com/kata/56676e8fabd2d1ff3000000c/train/javascript)
