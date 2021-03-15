@@ -1,4 +1,4 @@
-In no particular order if difficulties here are a collection of
+In no particular order of difficulty here are a collection of
 [codewars](https://www.codewars.com/) extra problems
 
 - [A bugs trilogy: Episode 1 - "Let Math.Random(); decide your future"](https://www.codewars.com/kata/562e98755e9214cd2500003d/train/javascript)
